@@ -1,0 +1,95 @@
+:root {
+  --brand-950: #0f2c54;
+  --brand-900: #16447a;
+  --brand-800: #1d64b8;
+  --brand-700: #2578db;
+  --brand-100: #e0f0ff;
+  --brand-50: #f2f8ff;
+
+  --teal-700: #0f766e;
+  --teal-600: #0d9488;
+  --teal-500: #14b8a6;
+  --teal-50: #eefcf9;
+
+  --sky-accent: #0284c7;
+  --sky-light: #bae6fd;
+  --sky-soft: #e6f6fe;
+
+  --amber-600: #d97706;
+  --amber-500: #f59e0b;
+  --amber-soft: #fef6e4;
+
+  --emerald-700: #047857;
+  --emerald-600: #059669;
+  --emerald-500: #10b981;
+  --emerald-100: #d1fae5;
+  --emerald-50: #ecfdf5;
+
+  --page-bg: #f3f7fc;
+  --surface-white: #ffffff;
+  --border-soft: #e2eaf3;
+  --border-strong: #c7d6e8;
+
+  --input-bg: #f8fafd;
+  --input-hover-bg: #ffffff;
+  --input-border: #d5e0ec;
+  --input-hover-border: #8db4e2;
+
+  --text-primary: #14263d;
+  --text-secondary: #526782;
+  --text-muted: #8499b2;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system,
+    sans-serif;
+  background-color: var(--page-bg);
+  background-image: radial-gradient(
+      ellipse 72% 48% at 14% 0%,
+      rgba(37, 120, 219, 0.11) 0%,
+      transparent 64%
+    ),
+    radial-gradient(
+      ellipse 62% 48% at 88% 100%,
+      rgba(20, 184, 166, 0.12) 0%,
+      transparent 66%
+    );
+  color: var(--text-primary);
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  letter-spacing: -0.01em;
+}
+
+input,
+select,
+textarea,
+button {
+  font-family: inherit;
+  font-size: 0.935rem;
+}
+
+::selection {
+  background-color: var(--brand-800);
+  color: var(--surface-white);
+}
